@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mariscos del Pacífico</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#eaf8ff;
+}
+
+header{
+    background:#0077b6;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#005f8f;
+    text-align:center;
+    padding:10px;
+}
+
+nav button{
+    background:white;
+    border:none;
+    padding:10px 20px;
+    margin:5px;
+    border-radius:5px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.seccion{
+    display:none;
+    padding:30px;
+    text-align:center;
+}
+
+.activa{
+    display:block;
+}
+
+.tarjeta{
+    background:white;
+    width:250px;
+    display:inline-block;
+    margin:15px;
+    padding:15px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+img{
+    width:100%;
+    border-radius:10px;
+}
+
+input, textarea{
+    width:80%;
+    max-width:400px;
+    padding:10px;
+    margin:8px;
+}
+
+button.enviar{
+    background:#0077b6;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+}
+
+footer{
+    background:#0077b6;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🦐 Mariscos del Pacífico 🦀</h1>
+    <p>Los mariscos más frescos al mejor precio</p>
+</header>
+
+<nav>
+    <button onclick="mostrar('inicio')">Inicio</button>
+    <button onclick="mostrar('productos')">Productos</button>
+    <button onclick="mostrar('contacto')">Contacto</button>
+</nav>
+
+<!-- INTERFAZ 1 -->
+<div id="inicio" class="seccion activa">
+    <h2>Bienvenido</h2>
+    <p>Somos una empresa dedicada a la venta de mariscos frescos y de alta calidad.</p>
+    <h3>¿Qué ofrecemos?</h3>
+    <p>Camarones, pescado, langosta, pulpo, ceviche y mucho más.</p>
+</div>
+
+<!-- INTERFAZ 2 -->
+<div id="productos" class="seccion">
+    <h2>Nuestros Productos</h2>
+
+    <div class="tarjeta">
+        <h3>🦐 Camarones</h3>
+        <p>Frescos y seleccionados.</p>
+        <p><strong>C$ 250 por libra</strong></p>
+    </div>
+
+    <div class="tarjeta">
+        <h3>🐟 Pescado</h3>
+        <p>Pescado fresco del día.</p>
+        <p><strong>C$ 180 por libra</strong></p>
+    </div>
+
+    <div class="tarjeta">
+        <h3>🦀 Cangrejo</h3>
+        <p>Excelente calidad.</p>
+        <p><strong>C$ 300 por libra</strong></p>
+    </div>
+
+    <div class="tarjeta">
+        <h3>🐙 Pulpo</h3>
+        <p>Ideal para ceviches y cocteles.</p>
+        <p><strong>C$ 350 por libra</strong></p>
+    </div>
+</div>
+
+<!-- INTERFAZ 3 -->
+<div id="contacto" class="seccion">
+    <h2>Contáctanos</h2>
+
+    <input type="text" placeholder="Nombre"><br>
+    <input type="email" placeholder="Correo electrónico"><br>
+    <textarea rows="5" placeholder="Escribe tu mensaje"></textarea><br>
+
+    <button class="enviar">Enviar</button>
+
+    <h3>Información</h3>
+    <p>📞 Teléfono: 8888-8888</p>
+    <p>📍 Managua, Nicaragua</p>
+</div>
+
+<footer>
+    © 2026 Mariscos del Pacífico
+</footer>
+
+<script>
+function mostrar(seccion){
+    let paginas = document.querySelectorAll('.seccion');
+
+    paginas.forEach(pagina=>{
+        pagina.classList.remove('activa');
+    });
+
+    document.getElementById(seccion).classList.add('activa');
+}
+</script>
+
+</body>
+</html>
